@@ -4,6 +4,11 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="theme-color" content="#0B0E1B">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Study with Kamy">
+<meta name="apple-mobile-web-app-status-bar-style" content="black">
+<link rel="apple-touch-icon" href="data:image/png;base64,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">
 <title>Study with Kamy</title>
 <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
 <style>
@@ -198,10 +203,12 @@ input[type=file]::file-selector-button{background:var(--card2);color:#fff;border
     </div>
     <div id="lkLogin" class="hidden">
       <p>سجّل الدخول برقم هاتفك وكلمة السر التي اخترتها عند الاشتراك.</p>
-      <input id="lgPhone" type="tel" inputmode="tel" placeholder="رقم الهاتف">
-      <input id="lgPass" type="password" placeholder="كلمة السر">
-      <button class="btn" style="width:100%" onclick="loginPhone()">دخول 🚀</button>
-      <p style="margin-top:12px"><a href="#" onclick="lkShow('form');return false" style="color:var(--blue)">إرسال طلب اشتراك جديد</a></p>
+      <form id="lgForm" method="post" action="#" onsubmit="loginPhone();return false">
+        <input id="lgPhone" name="username" type="text" inputmode="tel" autocomplete="username" autocapitalize="off" autocorrect="off" placeholder="رقم الهاتف">
+        <input id="lgPass" name="password" type="password" autocomplete="current-password" placeholder="كلمة السر">
+        <button class="btn" type="submit" style="width:100%">دخول 🚀</button>
+      </form>
+      <p style="margin-top:12px"><a href="#" onclick="lkShow('form',1);return false" style="color:var(--blue)">إرسال طلب اشتراك جديد</a></p>
     </div>
     <div id="lkPending" class="hidden">
       <p>✅ وصل طلبك وهو قيد المراجعة.<br>سيفتح لك الموقع بمجرد قبوله، ويمكنك البقاء في هذه الصفحة.</p>
@@ -238,6 +245,7 @@ input[type=file]::file-selector-button{background:var(--card2);color:#fff;border
 
 <!-- Dashboard -->
 <div class="view active" id="v-dashboard">
+  <div id="a2hs"></div>
   <div class="welcome">
     <h2>أهلاً <span id="wName">بيك</span> 👋</h2>
     <div class="mot" id="wMot"></div>
@@ -580,10 +588,12 @@ let S=store.get('swk_state',{xp:0,streak:0,lastStudy:'',done:[],review:[],asks:[
 
 /* ==================== UNLOCK ==================== */
 
-function lkShow(m){
+function lkShow(m,force){
+  if(m==='form'&&!force)m='login';
   [['Form','form'],['Login','login'],['Pending','pending']].forEach(a=>document.getElementById('lk'+a[0]).classList.toggle('hidden',a[1]!==m));
   document.getElementById('lockErr').textContent='';
   if(m==='form'){const s=document.getElementById('rqBranch');if(s.options.length<2)s.innerHTML='<option value="">اختر شعبتك</option>'+Object.keys(PROG).map(b=>`<option value="${esc(b)}">${esc(b)}</option>`).join('');}
+  if(m==='login'){const i=document.getElementById('lgPhone'),ph=localStorage.getItem('swk_phone');if(i&&ph&&!i.value)i.value=ph;}
   clearInterval(window._poll);if(m==='pending')window._poll=setInterval(()=>checkStatus(false),20000);
 }
 const lkErr=t=>{document.getElementById('lockErr').textContent=t;};
@@ -599,18 +609,39 @@ async function sendRequest(){
     const blob=await shrink(file),path=session.user.id+'/'+Date.now()+'.jpg';
     const up=await sb.storage.from('receipts').upload(path,blob,{contentType:'image/jpeg'});if(up.error)throw up.error;
     const {error}=await sb.rpc('submit_request',{p_first:first,p_last:last,p_branch:branch,p_phone:phone,p_pass:pass,p_receipt:path,p_track:track||null});if(error)throw error;
+    try{localStorage.setItem('swk_phone',phone);}catch(_){}
     lkShow('pending');
   }catch(e){const m=e&&e.message||String(e);lkErr(m==='phone_exists'?'هذا الرقم مسجّل من قبل. استعمل «لدي حساب مفعّل».':m==='invalid'?'تحقق من الحقول':'⚠️ تعذر الإرسال: '+m);}
   btn.disabled=false;
 }
 async function checkStatus(manual){
   if(!sb)return false;
-  const {data:{session}}=await sb.auth.getSession();if(!session){lkShow('form');return false;}
-  if(session.user.is_anonymous!==true){
+  const cached=store.get('swk_user',null),authed=localStorage.getItem('swk_auth')==='1';
+  let session=null;
+  try{const r=await sb.auth.getSession();session=r.data&&r.data.session;}catch(e){}
+  if(!session){lkShow('form');return false;}
+  const anon=session.user.is_anonymous===true;
+  /* تلميذ دخل سابقاً: ندخله فوراً من البيانات المحفوظة، ونتحقق في الخلفية. لا نُخرجه بسبب ضعف الإنترنت */
+  if(anon&&cached&&authed&&!manual){
+    clearInterval(window._poll);document.getElementById('lock').style.display='none';
+    enterApp();
+    try{
+      sb.from('students').select('name,branch,status,track,phone').eq('id',session.user.id).maybeSingle().then(r=>{
+        if(r.error)return;
+        const me=r.data;
+        if(!me||me.status!=='approved'){localStorage.removeItem('swk_auth');localStorage.removeItem('swk_user');location.reload();return;}
+        if(me.branch!==user.branch||me.track!==user.track||me.name!==user.name){user.name=me.name;user.branch=me.branch;user.track=me.track;store.set('swk_user',user);}
+      }).catch(()=>{});
+    }catch(e){}
+    return true;
+  }
+  if(!anon){
     const {data:adm}=await sb.from('admins').select('user_id').maybeSingle();
     if(adm){window._isAdmin=true;await adminEnter();return true;}
   }
-  const {data:me}=await sb.from('students').select('name,branch,status,track,phone').eq('id',session.user.id).maybeSingle();
+  let me=null,err=null;
+  try{const r=await sb.from('students').select('name,branch,status,track,phone').eq('id',session.user.id).maybeSingle();me=r.data;err=r.error;}catch(e){err=e;}
+  if(err){lkShow('login');lkErr('⚠️ تعذر الاتصال بالسيرفر. تأكد من الإنترنت وأعد المحاولة.');return false;}
   if(!me){lkShow('form');return false;}
   if(me.status==='approved'){user={name:me.name,branch:me.branch,track:me.track,phone:me.phone,at:new Date().toISOString()};store.set('swk_user',user);localStorage.setItem('swk_auth','1');clearInterval(window._poll);document.getElementById('lock').style.display='none';enterApp();return true;}
   lkShow('pending');if(manual)lkErr('⏳ طلبك ما زال قيد المراجعة');return false;
@@ -622,6 +653,8 @@ async function loginPhone(){
   try{
     await ensureSession();const {data:r,error}=await sb.rpc('login_phone',{p_phone:ph,p_pass:pw});if(error)throw error;
     if(r&&r.error){lkErr({bad_login:'❌ رقم الهاتف أو كلمة السر غير صحيحة',too_many:'⛔ محاولات كثيرة، انتظر 15 دقيقة',device_limit:'⛔ وصل حسابك لعدد الأجهزة المسموح. تواصل مع Kamy.',already_registered:'⚠️ هذا المتصفح مسجّل بحساب آخر',pending:'⏳ طلبك ما زال قيد المراجعة'}[r.error]||'⚠️ '+r.error);return;}
+    try{localStorage.setItem('swk_phone',ph);}catch(_){}
+    try{if(window.PasswordCredential&&navigator.credentials)navigator.credentials.store(new PasswordCredential({id:ph,password:pw,name:r.name||ph}));}catch(_){}
     user={name:r.name,branch:r.branch,track:r.track,phone:ph,at:new Date().toISOString()};store.set('swk_user',user);localStorage.setItem('swk_auth','1');
     document.getElementById('lock').style.display='none';enterApp();
   }catch(e){lkErr('⚠️ '+(e.message||e));}
@@ -711,7 +744,7 @@ async function enterApp(){
   const MOTS=['النجاح هو مجموع الجهود الصغيرة المتكررة كل يوم 💪','ما كاينش مستحيل، كاين غير "مازال ما بديتش" 🚀','كل مهمة كتكملها اليوم، هي نقطة كتربحيها فالباك 🎯','الاستمرارية تغلب الحماس — ركز على اليوم ديالك فقط 📅'];
   document.getElementById('wMot').textContent=MOTS[new Date().getDate()%MOTS.length];
   if(!window._cdT)window._cdT=setInterval(renderCD,60000);
-  await loadMyProgram();await setStart();renderAll();checkChan();
+  await loadMyProgram();await setStart();renderAll();checkChan();a2hsHint();
 }
 async function renderLib(){
   const box=document.getElementById('libList'),chips=document.getElementById('libChips'),items=[],p=PROG[user.branch];
@@ -865,7 +898,7 @@ function renderReview(){
 
 /* ---------- AI exercise generator ---------- */
 async function gxAsk(prompt){
-  const ctx='الشعبة: '+user.branch+(user.track?' ('+user.track+')':'');
+  const ctx=AI_RULES+'الشعبة: '+user.branch+(user.track?' ('+user.track+')':'');
   const {data,error}=await sb.functions.invoke(AI_FN,{body:{messages:[{role:'user',text:prompt}],context:ctx}});
   if(error){const st=error.context&&error.context.status;throw new Error(st===429?'limit':'fail');}
   if(!data||!data.text)throw new Error('fail');
@@ -1000,8 +1033,9 @@ function localReply(q){
     return r;
 }
 const mdHTML=t=>esc(t).replace(/\*\*(.+?)\*\*/g,'<b>$1</b>').replace(/^\s*[\*\-]\s+/gm,'• ').replace(/\n/g,'<br>');
+const AI_RULES='قواعد التنسيق: اكتب نصاً عادياً فقط. لا تستعمل LaTeX ولا علامة الدولار ولا عناوين بعلامة #. اكتب الرياضيات بنص عادي مثل g\'(x) و x² و √x و ∞ و ≤ و ∈ ℝ. استعمل ترقيماً بسيطاً (1. 2. 3.).\n';
 function aiContext(){
-  const p=PROG[user.branch];let c='الشعبة: '+user.branch+(user.track?' ('+user.track+')':'')+'\n';
+  const p=PROG[user.branch];let c=AI_RULES+'الشعبة: '+user.branch+(user.track?' ('+user.track+')':'')+'\n';
   if(p){const all=flatDays(),fd=all[todayIdx()-1];
     if(fd){const a=fd.d.am,b=fd.d.pm;c+='درس الحصة الصباحية: '+a.s+' — '+a.t+'\nدرس الحصة المسائية: '+b.s+' — '+b.t+'\nنقاط الدرس: '+(b.pts||[]).join('؛ ')+'\n';}
     c+='تقدم التلميذ: '+S.done.length+' من '+(all.length*2)+' مهمة، أيام متتالية: '+S.streak+'، دروس للمراجعة: '+S.review.length;}
@@ -1208,9 +1242,44 @@ function saveDay(){
   saveProgs();toast('✅ تم الحفظ — البرنامج محدّث');renderDayEditor();
 }
 
+/* ---------- حفظ الدخول: تثبيت التخزين + تلميح الإضافة للشاشة الرئيسية ---------- */
+try{navigator.storage&&navigator.storage.persist&&navigator.storage.persist();}catch(_){}
+(function(){
+  try{
+    const ic=document.querySelector('link[rel="apple-touch-icon"]');
+    const m={name:'Study with Kamy',short_name:'Kamy',start_url:location.pathname||'./',scope:(location.pathname||'/').replace(/[^\/]*$/,'')||'./',display:'standalone',background_color:'#0B0E1B',theme_color:'#0B0E1B',lang:'ar',dir:'rtl',icons:ic?[{src:ic.href,sizes:'180x180',type:'image/png'}]:[]};
+    const l=document.createElement('link');l.rel='manifest';
+    l.href=URL.createObjectURL(new Blob([JSON.stringify(m)],{type:'application/manifest+json'}));
+    document.head.appendChild(l);
+  }catch(_){}
+})();
+const isStandalone=()=>window.navigator.standalone===true||(window.matchMedia&&matchMedia('(display-mode: standalone)').matches);
+function a2hsHint(){
+  if(window._isAdmin||isStandalone()||localStorage.getItem('swk_a2hs'))return;
+  const box=document.getElementById('a2hs');if(!box)return;
+  const ios=/iphone|ipad|ipod/i.test(navigator.userAgent);
+  const how=ios?'اضغط زر المشاركة ⬆️ في Safari ثم «إضافة إلى الشاشة الرئيسية» (Add to Home Screen)':'اضغط ⋮ في Chrome ثم «إضافة إلى الشاشة الرئيسية» (Add to Home screen)';
+  box.innerHTML='<div class="card" style="margin-bottom:14px;border-color:var(--gold)"><b>📲 باش يبقى حسابك محفوظ ولا تعاود تدخل</b><p class="muted" style="margin:8px 0 12px">'+how+'، ثم افتح الموقع من الأيقونة دائماً.</p><button class="btn sm ghost" onclick="localStorage.setItem(\'swk_a2hs\',\'1\');document.getElementById(\'a2hs\').innerHTML=\'\'">فهمت ✕</button></div>';
+}
+
+/* دخول تلقائي إذا كان المتصفح يحفظ كلمة السر (Chrome / Samsung Internet) */
+async function tryAutoLogin(){
+  if(window._autoTried||!window.PasswordCredential||!navigator.credentials)return;
+  if(document.getElementById('lock').style.display==='none')return;
+  window._autoTried=true;
+  try{
+    const c=await navigator.credentials.get({password:true,mediation:'silent'});
+    if(c&&c.id&&c.password){
+      document.getElementById('lgPhone').value=c.id;
+      document.getElementById('lgPass').value=c.password;
+      lkShow('login');loginPhone();
+    }
+  }catch(_){}
+}
+
 /* ==================== INIT ==================== */
 lkShow('form');
-checkStatus(false).catch(()=>{}).then(()=>{document.getElementById('lock').style.visibility='visible';});
+checkStatus(false).catch(()=>{}).then(()=>{document.getElementById('lock').style.visibility='visible';tryAutoLogin();});
 setTimeout(()=>{document.getElementById('lock').style.visibility='visible';},4000);
 </script>
 </body>
